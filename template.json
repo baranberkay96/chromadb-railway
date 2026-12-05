@@ -1,5 +1,5 @@
 {
-  "name": "Chroma 1.5 Vector Database",
+  "name": "Chroma Vector Database",
   "description": "Chroma vector database for RAG and embeddings, behind token auth.",
   "category": "AI/ML",
   "tags": [
@@ -110,5 +110,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "Chroma 1.5 Vector Database"
 }

@@ -1,10 +1,10 @@
-# Chroma 1.5 Vector Database: Railway template spec
+# Chroma Vector Database: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Chroma 1.5 Vector Database** (26 chars) |
+| Name | **Chroma Vector Database** (26 chars) |
 | Description | Chroma vector database for RAG and embeddings, behind token auth. (65 chars) |
 | Category | AI/ML |
 | Tags | chroma, chromadb, vector-database, embeddings, rag, ai, llm |
